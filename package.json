@@ -1,0 +1,1 @@
+{"description":"Cutest Kitten Picture Showdown entry: writes one AI-generated kitten picture to /output/entry.png","engines":{"node":">=22"},"license":"MIT","name":"kitten-picture-showdown","type":"module","version":"1.0.0"}
